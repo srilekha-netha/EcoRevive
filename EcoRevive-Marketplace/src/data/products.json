@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Eco-Friendly Water Bottle",
+      "price": 15.99,
+      "category": "Plastic",
+      "material": "BPA-free plastic",
+      "description": "A reusable water bottle made from eco-friendly materials, perfect for staying hydrated on the go.",
+      "image": "images/products/water-bottle.png"
+    },
+    {
+      "id": 2,
+      "name": "Organic Cotton Tote Bag",
+      "price": 12.50,
+      "category": "Fabric",
+      "material": "100% organic cotton",
+      "description": "A stylish and sustainable tote bag made from organic cotton, ideal for shopping or daily use.",
+      "image": "images/products/tote-bag.png"
+    },
+    {
+      "id": 3,
+      "name": "Recycled Paper Notebook",
+      "price": 8.99,
+      "category": "Paper",
+      "material": "Recycled paper",
+      "description": "A notebook made from 100% recycled paper, perfect for jotting down notes and ideas.",
+      "image": "images/products/notebook.png"
+    },
+    {
+      "id": 4,
+      "name": "Stainless Steel Straw Set",
+      "price": 10.00,
+      "category": "Metal",
+      "material": "Stainless steel",
+      "description": "A set of reusable stainless steel straws, great for reducing plastic waste.",
+      "image": "images/products/straw-set.png"
+    },
+    {
+      "id": 5,
+      "name": "Biodegradable Phone Case",
+      "price": 19.99,
+      "category": "Plastic",
+      "material": "Biodegradable plastic",
+      "description": "A phone case made from biodegradable materials, providing protection without harming the planet.",
+      "image": "images/products/phone-case.png"
+    }
+  ]
+}
